@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F20T27/books4share/blob/master/doc/Storyboard%20Sequences.png)
