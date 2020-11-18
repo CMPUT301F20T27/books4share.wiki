@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F20T27/books4share/blob/master/doc/Project%20Part3%20-%20UML%20class%20.png)
