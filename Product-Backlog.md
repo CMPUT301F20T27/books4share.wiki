@@ -20,7 +20,7 @@ Total Story Points: 96
 |7|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|Low|1|In Progress|
 |7|US 05.02.01|As an owner, I want to decline a request on one of my books.|Medium|2|In Progress|
 |8|US 05.03.01|As a borrower, I want to be notified of an accepted request.|Medium|5|In Progress|
-|9|US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|Medium|3|TODO|
+|9|US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|Medium|3|Done|
 |9|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|Medium|3|In Progress|
 |9|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|Low|3|In Progress|
 |9|US 06.03.01|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |Medium|3|TODO|
