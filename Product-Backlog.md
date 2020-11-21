@@ -15,7 +15,7 @@ Total Story Points: 96
 |5|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|Low|3|In Progress|
 |6|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|Low|3|Done|
 |6|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|Medium|2|In Progress|
-|7|US 04.03.01|As an owner, I want to be notified of a request.|Medium|2|Done|
+|7|US 04.03.01|As an owner, I want to be notified of a request.|Medium|2|In Progress|
 |7|US 04.04.01|As an owner, I want to view all the requests on one of my books.|High|1|In Progress|
 |7|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|Low|1|In Progress|
 |7|US 05.02.01|As an owner, I want to decline a request on one of my books.|Medium|2|In Progress|
