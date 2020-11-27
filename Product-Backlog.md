@@ -14,20 +14,20 @@ Total Story Points: 96
 |5|US 03.01.01|As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword.|Medium|3|Done|
 |5|US 03.02.01|As a borrower, I want search results to show each book with its description, owner username, and status.|Low|3|Done|
 |6|US 04.01.01|As a borrower, I want to request a book that is not currently accepted or borrowed.|Low|3|Done|
-|6|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|Medium|2|In Progress|
-|7|US 04.03.01|As an owner, I want to be notified of a request.|Medium|2|In Progress|
-|7|US 04.04.01|As an owner, I want to view all the requests on one of my books.|High|1|In Progress|
-|7|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|Low|1|In Progress|
-|7|US 05.02.01|As an owner, I want to decline a request on one of my books.|Medium|2|In Progress|
-|8|US 05.03.01|As a borrower, I want to be notified of an accepted request.|Medium|5|In Progress|
+|6|US 04.02.01|As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status.|Medium|2|Done|
+|7|US 04.03.01|As an owner, I want to be notified of a request.|Medium|2|Done|
+|7|US 04.04.01|As an owner, I want to view all the requests on one of my books.|High|1|Done|
+|7|US 05.01.01|As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.)|Low|1|Done|
+|7|US 05.02.01|As an owner, I want to decline a request on one of my books.|Medium|2|Done|
+|8|US 05.03.01|As a borrower, I want to be notified of an accepted request.|Medium|5|Done|
 |9|US 05.04.01|As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.|Medium|3|Done|
-|9|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|Medium|3|In Progress|
-|9|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|Low|3|In Progress|
+|9|US 06.01.01|As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.|Medium|3|Done|
+|9|US 06.02.01|As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.|Low|3|Done|
 |9|US 06.03.01|As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. |Medium|3|TODO|
-|9|US 07.01.01|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|Medium|3|In Progress|
-|9|US 07.02.01|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|Medium|3|In Progress|
+|9|US 07.01.01|As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.|Medium|3|TODO|
+|9|US 07.02.01|As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.|Medium|3|TODO|
 |9|US 08.01.01|As an owner, I want to optionally attach a photograph to a book of mine.|High|3|Done|
 |12|US 08.02.01|As an owner, I want to delete any attached photograph for a book of mine.|Low|8|Done|
 |12|US 08.03.01|As an owner or borrower, I want to view any attached photograph for a book.|Medium|1|Done|
-|11|US 09.01.01|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|High|8|In Progress|
-|11|US 09.02.01|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|High|5|In Progress|
+|11|US 09.01.01|As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.|High|8|Done|
+|11|US 09.02.01|As a borrower, I want to view the geo location of where to receive a book I will be borrowing.|High|5|Done|
