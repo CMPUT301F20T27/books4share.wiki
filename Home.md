@@ -12,7 +12,7 @@ Welcome to the books4share wiki!
 **Project Part 4 Deliverables：**
 
 * [Product Backlog](https://github.com/CMPUT301F20T27/books4share/wiki/Product-Backlog)
-* 
+* [Storyboard Sequences](https://github.com/CMPUT301F20T27/books4share/wiki/Product-Backlog)
 * 
 * 
 * 
