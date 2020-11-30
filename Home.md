@@ -14,5 +14,4 @@ Welcome to the books4share wiki!
 * [Product Backlog](https://github.com/CMPUT301F20T27/books4share/wiki/Product-Backlog)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T27/books4share/wiki/Storyboard-Sequences)
 * [UML](https://github.com/CMPUT301F20T27/books4share/blob/master/doc/Project%20Part4%20-%20UML%20class.png)
-* 
-* 
+* [Demo Video](https://drive.google.com/file/d/1YClGMZLr_yF625Rd5jDTZBE9MQ3EwpPH/view?usp=sharing)
