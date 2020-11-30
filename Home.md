@@ -13,6 +13,6 @@ Welcome to the books4share wiki!
 
 * [Product Backlog](https://github.com/CMPUT301F20T27/books4share/wiki/Product-Backlog)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T27/books4share/wiki/Storyboard-Sequences)
-* [UML]
+*
 * 
 * 
